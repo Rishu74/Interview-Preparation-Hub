@@ -1,0 +1,40 @@
+const jwt = require("jsonwebtoken");
+
+const authMiddleware = (req, res, next) => {
+  try {
+    // Get token from Authorization header
+    const token = req.headers.authorization?.split(" ")[1] || req.headers.authorization;
+
+    if (!token) {
+      return res.status(401).json({
+        message: "No token provided. Authorization denied.",
+      });
+    }
+
+    // Verify token
+    const decoded = jwt.verify(token, process.env.JWT_SECRET);
+
+    // Attach user info to request
+    req.user = decoded;
+
+    next();
+  } catch (error) {
+    if (error.name === "TokenExpiredError") {
+      return res.status(401).json({
+        message: "Token expired. Please login again.",
+      });
+    }
+
+    if (error.name === "JsonWebTokenError") {
+      return res.status(401).json({
+        message: "Invalid token. Authorization denied.",
+      });
+    }
+
+    res.status(500).json({
+      message: "Token verification failed.",
+    });
+  }
+};
+
+module.exports = authMiddleware;

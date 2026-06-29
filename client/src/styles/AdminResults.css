@@ -1,0 +1,193 @@
+/* Filters Section */
+.filters-section {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-group label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.filter-select,
+.filter-input {
+  padding: 10px 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  background: white;
+  color: #333;
+}
+
+.filter-select:focus,
+.filter-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+/* Results Table */
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.results-table thead {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-weight: 600;
+}
+
+.results-table th {
+  padding: 18px 15px;
+  text-align: left;
+  border-bottom: 2px solid #ddd;
+}
+
+.results-table tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.results-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.results-table td {
+  padding: 15px;
+}
+
+.result-row .user-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.result-row .user-email {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.result-row .category {
+  font-weight: 500;
+  color: #667eea;
+}
+
+.result-row .score {
+  font-weight: 600;
+  color: #333;
+}
+
+.result-row .percentage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.percentage-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.percentage-badge {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-align: center;
+  min-width: 55px;
+}
+
+.percentage-badge.excellent {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.percentage-badge.good {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.percentage-badge.average {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.percentage-badge.poor {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.result-row .questions {
+  text-align: center;
+  font-weight: 500;
+}
+
+.result-row .date {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .filters-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .results-table {
+    font-size: 0.85rem;
+  }
+
+  .results-table th,
+  .results-table td {
+    padding: 12px 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .filters-section {
+    grid-template-columns: 1fr;
+  }
+
+  .results-table {
+    font-size: 0.8rem;
+  }
+
+  .results-table th,
+  .results-table td {
+    padding: 10px 8px;
+  }
+
+  .percentage-badge {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .table-section {
+    overflow-x: auto;
+  }
+
+  .results-table {
+    min-width: 700px;
+  }
+}

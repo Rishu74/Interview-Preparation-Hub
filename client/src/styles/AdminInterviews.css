@@ -1,0 +1,164 @@
+/* Interviews Table */
+.interviews-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.interviews-table thead {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-weight: 600;
+}
+
+.interviews-table th {
+  padding: 18px 15px;
+  text-align: left;
+  border-bottom: 2px solid #ddd;
+}
+
+.interviews-table tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.interviews-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.interviews-table td {
+  padding: 15px;
+}
+
+.interview-row .user-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.interview-row .user-email {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.interview-row .category {
+  font-weight: 500;
+  color: #667eea;
+}
+
+.interview-row .score {
+  text-align: center;
+}
+
+.interview-row .score .score-badge {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-align: center;
+  min-width: 75px;
+}
+
+.interview-row .score .score-badge.excellent {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.interview-row .score .score-badge.good {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.interview-row .score .score-badge.average {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.interview-row .score .score-badge.poor {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.interview-row .status {
+  text-align: center;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.status-badge.completed {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.in-progress {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.interview-row .duration {
+  text-align: center;
+  font-weight: 500;
+  color: #333;
+}
+
+.interview-row .date {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .interviews-table {
+    font-size: 0.85rem;
+  }
+
+  .interviews-table th,
+  .interviews-table td {
+    padding: 12px 10px;
+  }
+
+  .status-badge,
+  .score-badge {
+    padding: 6px 10px;
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .interviews-table {
+    font-size: 0.8rem;
+  }
+
+  .interviews-table th,
+  .interviews-table td {
+    padding: 10px 8px;
+  }
+
+  .status-badge {
+    padding: 5px 8px;
+    font-size: 0.7rem;
+  }
+
+  .score-badge {
+    min-width: 60px;
+    padding: 4px 8px;
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .table-section {
+    overflow-x: auto;
+  }
+
+  .interviews-table {
+    min-width: 700px;
+  }
+}

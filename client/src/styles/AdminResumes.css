@@ -1,0 +1,173 @@
+/* Resumes Table */
+.resumes-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.resumes-table thead {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-weight: 600;
+}
+
+.resumes-table th {
+  padding: 18px 15px;
+  text-align: left;
+  border-bottom: 2px solid #ddd;
+}
+
+.resumes-table tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.resumes-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.resumes-table td {
+  padding: 15px;
+}
+
+.resume-row .user-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.resume-row .user-email {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.resume-row .file-name {
+  color: #667eea;
+  font-weight: 500;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.resume-row .file-size {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.resume-row .score {
+  text-align: center;
+}
+
+.score-badge {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-align: center;
+  min-width: 65px;
+}
+
+.score-badge.excellent {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.score-badge.good {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.score-badge.average {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.score-badge.poor {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.stat-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+  min-width: 35px;
+}
+
+.stat-badge.strengths {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.stat-badge.weaknesses {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.stat-badge.missing-skills {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.resume-row .date {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .resumes-table {
+    font-size: 0.85rem;
+  }
+
+  .resumes-table th,
+  .resumes-table td {
+    padding: 12px 10px;
+  }
+
+  .score-badge {
+    min-width: 55px;
+    padding: 6px 10px;
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .resumes-table {
+    font-size: 0.8rem;
+  }
+
+  .resumes-table th,
+  .resumes-table td {
+    padding: 10px 8px;
+  }
+
+  .file-name {
+    max-width: 120px;
+  }
+
+  .stat-badge {
+    padding: 4px 8px;
+    font-size: 0.7rem;
+  }
+
+  .score-badge {
+    min-width: 50px;
+    padding: 4px 8px;
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .table-section {
+    overflow-x: auto;
+  }
+
+  .resumes-table {
+    min-width: 900px;
+  }
+}
